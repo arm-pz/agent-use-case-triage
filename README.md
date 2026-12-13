@@ -6,6 +6,8 @@ Agent skill that decides whether a proposed AI agent use case should be built. S
 npx skills add arm-pz/agent-use-case-triage
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/agent-use-case-triage
+
 Or copy this folder into your agent's skills directory (`~/.claude/skills/`, `.agents/skills/`, `.cursor/skills/`). It needs `python3` (standard library only) for the scoring script.
 
 Check it loaded: the skill `agent-use-case-triage` appears in your agent's skill list.
